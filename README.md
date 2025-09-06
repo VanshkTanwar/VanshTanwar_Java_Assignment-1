@@ -39,9 +39,9 @@ Welcome to the Banking Application!
 6. Exit
 
 Enter your choice: 1
-Enter account holder name: Nakul Arora
-Enter initial deposit amount: 100000000000
-Enter email address: nakularora697@gmail.com
-Enter phone number: 9310384886
+Enter account holder name: Vansh Tanwar
+Enter initial deposit amount: 1000000
+Enter email address: tanwarvansh89@gmail.com
+Enter phone number:8130586834
 
 Account created successfully with Account Number: 1001
